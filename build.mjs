@@ -10,7 +10,7 @@ const TITLE = process.env.TITLE || 'noteを事業にする作戦';
 const DESC = process.env.DESC || '11月6日のご相談のまとめと、これからの作戦です（森川より）';
 const P = process.env.P || '';
 const OGIMG = process.env.OGIMG || 'img/mascot_invite.webp';
-const URL_ = 'https://mm738966m-boop.github.io/saito-share/';
+const URL_ = 'https://go.fulfull.jp/saito-share/';
 const PAGE_URL = URL_ + (OUT === 'index.html' ? '' : OUT.replace(/index\.html$/, ''));
 const b64 = u8 => Buffer.from(u8).toString('base64');
 const salt = crypto.getRandomValues(new Uint8Array(16));
